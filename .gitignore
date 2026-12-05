@@ -1,2 +1,6 @@
 bak/
 
+
+# Generated: py-schematron cache, and the compact schema for nxml (trang)
+out/*.harvested.sch
+out/*.rnc
